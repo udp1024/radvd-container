@@ -101,9 +101,9 @@ MIT License
 
 ## Versions
 
-* **Project Version**: 2.20
-* **OS**: Alpine Linux 3.23
-* **Software**: radvd 2.20-r0
+* **Project Version**: 2.21
+* **OS**: Alpine Linux 3.24
+* **Software**: radvd 2.21-r0
 
 ## Usage
 
